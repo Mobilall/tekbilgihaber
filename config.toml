@@ -1,0 +1,5 @@
+baseURL = "/"
+languageCode = "tr"
+title = "Haber Sitesi"
+theme = "haber-theme"
+paginate = 10
